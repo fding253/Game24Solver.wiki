@@ -1,5 +1,5 @@
-#Reverse Polish Notation
-##AKA postfix notation
+# Reverse Polish Notation
+## AKA postfix notation
 
 Reverse Polish notation is a way to write arithmetic expressions such that operators follow their operand(s). Unlike typical infix notation, where a binary operator comes in between its two operands, postfix notation eliminates the need for parentheses.
 
